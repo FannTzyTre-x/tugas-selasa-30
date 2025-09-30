@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Smkn 4 tasikmalaya</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"
+      rel="stylesheet"
+    />
+    <!-- Font Awesome -->
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <!-- AOS CSS -->
+<link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+<!-- Custom Style (tambahkan di bawah link Bootstrap di <head>) -->
+    <style>
+      /* General */
+      body {
+        font-family: "Segoe UI", sans-serif;
+        line-height: 1.6;
+      }
+      h2,
+      h3 {
+        font-weight: bold;
+      }
+
+      /* Navbar */
+      .navbar {
+        background: rgba(69, 227, 255, 0.8);
+        backdrop-filter: blur(5px);
+        border: 2px solid black;
+      }
+
+      /* Carousel */
+      .carousel img {
+        height: 450px;
+        object-fit: cover;
+      }
+      .carousel-caption-custom {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        text-shadow: 1px 1px 3px black;
+        text-align: center;
+      }
+
+      /* Cards umum */
+      .card img {
+        border-radius: 8px;
+        object-fit: cover;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        transition: 0.3s ease;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Statistik (Total Guru/Siswa) */
+      .total-section {
+        background-color: #31e8f5;
+        padding: 40px 0;
+        border-radius: 8px;
+      }
+      .total-card h2 {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+      }
+
+      /* Why Us */
+      .why-us-section {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 20px;
+        margin: 60px auto;
+      }
+      .why-us-text {
+        flex: 1 1 50%;
+      }
+      .why-us-image {
+        flex: 1 1 40%;
+      }
+      .why-us-image img {
+        width: 100%;
+        border-radius: 8px;
+      }
+      .feature-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+      .feature-icon {
+        width: 50px;
+        height: 50px;
+        margin-right: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        background: #31e8f5;
+        border-radius: 50%;
+        color: white;
+      }
+
+      /* Footer */
+      footer {
+        background: #31e8f5;
+        color: white;
+        padding: 20px 0;
+        margin-top: 50px;
+      }
+      footer a {
+        color: white;
+        text-decoration: none;
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top rounded-4 fw-bold px-4 my-2">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="https://1.bp.blogspot.com/-TvAfTQttnag/VmOGnts3X0I/AAAAAAAACx8/LU5_7BaTWPQ/s320/LOGO%2BSMKN4%2B2015.png"
+            alt="Logo SMKN 4"
+            width="40"
+            class="me-2"
+          />
+          <span>SMKN 4<br />Tasikmalaya</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+       <style>
+  /* Pastikan navbar-nav jadi flex container dan centering */
+  .navbar-nav {
+    display: flex !important;
+    justify-content: center !important;
+    width: 100%;
+  }
+</style>
+
+<div class="collapse navbar-collapse nav-underline" id="navbarSupportedContent">
+  <ul class="navbar-nav mb-2 mb-lg-1">
+    <li class="nav-item">
+      <a class="nav-link active" href="index.html">Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link  mx-1" href="halaman ekstrakulikuler.html">Eksrtakulikuler</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link  mx-1" href="halaman galeri.html">Galeri</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link  mx-1" href="jurusan.html">jurusan</a>
+    </li>
+
+    <!-- Dropdown Profil -->
+    <li class="nav-item dropdown mx-1">
+      <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Profil</a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="VIsidanmisi.html">Visi Dan Misi</a></li>
+        <li><a class="dropdown-item" href="halaamansejarah.html">Sejarah</a></li>
+        <li><a class="dropdown-item" href="halaamansejarah.html">Jurusan</a></li>
+        <li><hr class="dropdown-divider" /></li>
+        <li><a class="dropdown-item" href="#">Something else here</a></li>
+      </ul>
+    </li>
+
+    <!-- Dropdown Lainnya -->
+    <li class="nav-item dropdown mx-1">
+      <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Dropdown</a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Visi Dan Misi</a></li>
+        <li><a class="dropdown-item" href="berita.html">Berita</a></li>
+        <li><a class="dropdown-item" href="#">Another action</a></li>
+        <li><hr class="dropdown-divider" /></li>
+        <li><a class="dropdown-item" href="#">Something else here</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+      </div>
+    </nav>
+
+    <!-- END NAVBAR -->
+            <div class="container">
+            <!-- visi dan misi -->
+<!-- VISI MISI MODERN -->
+<div class="container my-5">
+
+  <!-- Section Title -->
+  <h2 class="section-title" data-aos="fade-down">Visi & Misi SMK Negeri 4 Tasikmalaya</h2>
+
+  <!-- Visi -->
+  <div class="card card-custom mb-4" data-aos="fade-up">
+    <div class="card-body text-center">
+      <h4 class="text-info mb-3">Visi</h4>
+      <p class="fw-semibold">"TERWUJUDNYA LULUSAN YANG CERDAS, AKTIF, KOMPETITIF, ADAPTIF, DAN PRODUKTIF BERLANDASKAN IMAN DAN TAKWA"</p>
+      <p class="fst-italic">(CAKAP BERIMTAK)</p>
+    </div>
+  </div>
+
+  <!-- Misi -->
+  <div class="card card-custom mb-4" data-aos="fade-up" data-aos-delay="100">
+    <div class="card-body">
+      <h4 class="text-center text-info mb-3">Misi</h4>
+      <ul>
+        <li>Menyiapkan SDM yang cerdas dan kompeten (hardskill & softskill).</li>
+        <li>Meningkatkan kreativitas dan aktivitas positif seluruh warga sekolah.</li>
+        <li>Mewujudkan manajemen yang efektif, efisien, dan transparan.</li>
+        <li>Mengembangkan potensi melalui kegiatan akademik dan non-akademik.</li>
+        <li>Menghadirkan sarana-prasarana yang inovatif dan menyenangkan.</li>
+        <li>Menumbuhkan jiwa wirausaha melalui TEFA dan Kelas Industri.</li>
+        <li>Membangun kemitraan aktif dengan IDUKA dan lembaga relevan.</li>
+        <li>Membentuk sikap dan perilaku yang baik di dalam dan luar sekolah.</li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- Tujuan -->
+  <div class="card card-custom mb-5" data-aos="fade-up" data-aos-delay="200">
+    <div class="card-body">
+      <h4 class="text-center text-info mb-3">Tujuan SMK Negeri 4 Tasikmalaya</h4>
+      <ul>
+        <li>Meningkatkan rata-rata nilai UN dan integritas siswa di atas nasional (2026).</li>
+        <li>50% lulusan langsung terserap kerja pada tahun tamat.</li>
+        <li>Meningkatkan prestasi akademik dan non-akademik hingga tingkat nasional.</li>
+        <li>Tenaga pendidik minimal S1, linier, dan paham Kurikulum Merdeka (2024).</li>
+        <li>Sekolah Adiwiyata (2026), akreditasi A (2024), dan perpustakaan akreditasi A (2026).</li>
+        <li>Memiliki LSP, TUK, dan BKK yang aktif dan terverifikasi (2025).</li>
+        <li>Implementasi penuh Kurikulum Merdeka di semua tingkat (2024).</li>
+        <li>Teaching Factory aktif di semua jurusan sesuai standar industri (2024).</li>
+        <li>Menjadi BLUD (2025) dan membangun karakter siswa melalui berbagai program.</li>
+      </ul>
+    </div>
+  </div>
+</div>
+</div>
+<!-- END -->
+                <!-- tutup buka -->
+  <!-- Footer / Alamat -->
+    <footer>
+      <div class="container">
+        <div class="row">
+          <div class="col-md-6">
+            <h5>Alamat</h5>
+            <p>
+              SMKN 4 Tasikmalaya<br />
+              Jl. Depok, Sukamenak, Purbaratu, Kota Tasikmalaya, Jawa Barat
+              46196
+            </p>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.213116362029!2d108.25189907500041!3d-7.329945292678408!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f59eeb6bda36f%3A0xa9e724a275da6c2d!2sSMK%20Negeri%204%20Tasikmalaya!5e0!3m2!1sid!2sid!4v1758345717334!5m2!1sid!2sid"
+              width="500px"
+                  height="200"
+              style="border: 0"
+              loading="lazy"
+            ></iframe>
+          </div>
+                <div class="col-md-3 mb-4">
+          <h4 class="text-white">Media Sosial</h4>
+          <a
+            href="https://www.youtube.com/channel/UCHKHj5jVQYjUAbD3rMqMJhQ"
+            target="_blank"
+            class="text-white d-block mb-2"
+            ><i class="bi bi-youtube"></i> YouTube</a
+          >
+          <a
+            href="https://www.facebook.com/SMKN4TasikmalayaOfficial"
+            target="_blank"
+            class="text-white d-block mb-2"
+            ><i class="bi bi-facebook"></i> Facebook</a
+          >
+          <a
+            href="https://www.instagram.com/smkn4tasikmalaya/"
+            target="_blank"
+            class="text-white d-block mb-2"
+            ><i class="bi bi-instagram"></i> Instagram</a
+          >
+          <a
+            href="https://www.tiktok.com/@smkn4tasikmalaya"
+            target="_blank"
+            class="text-white d-block mb-2"
+            ><i class="bi bi-tiktok"></i> TikTok</a
+          >
+          <a
+            href="https://twitter.com/smkn4tasik"
+            target="_blank"
+            class="text-white d-block"
+            ><i class="bi bi-twitter"></i> Twitter</a
+          >
+        </div>
+
+          <div class="col-md-3">
+            <h5>Tautan</h5>
+            <ul class="list-unstyled">
+              <li><a href="#">Kemendikbud</a></li>
+              <li><a href="#">Provinsi Jabar</a></li>
+              <li><a href="#">Ruang GTK</a></li>
+            </ul>
+          </div>
+        </div>
+        <hr />
+        <p class="text-center">
+          &copy; 2025 SMKN 4 Tasikmalaya | Dibuat dengan Bootstrap oleh Tofan
+        </p>
+      </div>
+    </footer>
+
+<!-- AOS JS -->
+<script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init({
+    duration: 800,
+    once: true
+  });
+</script>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    </body>
+</html>

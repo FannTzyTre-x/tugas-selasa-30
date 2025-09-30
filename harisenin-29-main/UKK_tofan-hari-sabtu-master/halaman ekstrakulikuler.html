@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="en">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ekstrakurikuler - SMKN 4 Tasikmalaya</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      font-family: "Segoe UI", sans-serif;
+      background: #f7fcfd;
+    }
+
+    /* Container eskul */
+    .eskul-section {
+      background: #12b5f0db;
+      padding: 50px 20px;
+      border-radius: 15px;
+    }
+
+    /* Card */
+    .eskul-card {
+      max-width: 540px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      opacity: 0;
+      transform: translateY(40px);
+    }
+
+    .eskul-card.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .eskul-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    }
+
+    .eskul-card img {
+      object-fit: cover;
+      height: 100%;
+      transition: transform 0.4s ease;
+    }
+
+    .eskul-card:hover img {
+      transform: scale(1.05);
+    }
+
+    .eskul-title {
+      font-weight: bold;
+    }
+  </style>
+ <style>
+      /* General */
+      body {
+        font-family: "Segoe UI", sans-serif;
+        line-height: 1.6;
+      }
+      h2,
+      h3 {
+        font-weight: bold;
+      }
+
+      /* Navbar */
+      .navbar {
+        background: rgba(69, 227, 255, 0.8);
+        backdrop-filter: blur(5px);
+        border: 2px solid black;
+      }
+
+      /* Carousel */
+      .carousel img {
+        height: 450px;
+        object-fit: cover;
+      }
+      .carousel-caption-custom {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        text-shadow: 1px 1px 3px black;
+        text-align: center;
+      }
+
+      /* Cards umum */
+      .card img {
+        border-radius: 8px;
+        object-fit: cover;
+      }
+      .card:hover {
+        transform: translateY(-5px);
+        transition: 0.3s ease;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      }
+
+      /* Statistik (Total Guru/Siswa) */
+      .total-section {
+        background-color: #31e8f5;
+        padding: 40px 0;
+        border-radius: 8px;
+      }
+      .total-card h2 {
+        font-size: 2rem;
+        margin-bottom: 0.5rem;
+      }
+
+      /* Why Us */
+      .why-us-section {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 20px;
+        margin: 60px auto;
+      }
+      .why-us-text {
+        flex: 1 1 50%;
+      }
+      .why-us-image {
+        flex: 1 1 40%;
+      }
+      .why-us-image img {
+        width: 100%;
+        border-radius: 8px;
+      }
+      .feature-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+      .feature-icon {
+        width: 50px;
+        height: 50px;
+        margin-right: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 24px;
+        background: #31e8f5;
+        border-radius: 50%;
+        color: white;
+      }
+
+      /* Footer */
+      footer {
+        background: #31e8f5;
+        color: white;
+        padding: 20px 0;
+        margin-top: 50px;
+      }
+      footer a {
+        color: white;
+        text-decoration: none;
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top rounded-4 fw-bold px-4 my-2">
+      <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+          <img
+            src="https://1.bp.blogspot.com/-TvAfTQttnag/VmOGnts3X0I/AAAAAAAACx8/LU5_7BaTWPQ/s320/LOGO%2BSMKN4%2B2015.png"
+            alt="Logo SMKN 4"
+            width="40"
+            class="me-2"
+          />
+          <span>SMKN 4<br />Tasikmalaya</span>
+        </a>
+        <button
+          class="navbar-toggler"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+       <style>
+  /* Pastikan navbar-nav jadi flex container dan centering */
+  .navbar-nav {
+    display: flex !important;
+    justify-content: center !important;
+    width: 100%;
+  }
+</style>
+
+<div class="collapse navbar-collapse nav-underline" id="navbarSupportedContent">
+  <ul class="navbar-nav mb-2 mb-lg-1">
+    <li class="nav-item">
+      <a class="nav-link" href="index.html">Home</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link active mx-1" href="halaman ekstrakulikuler.html">Eksrtakulikuler</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link   mx-1" href="halaman galeri.html">Galeri</a>
+    </li>
+    <li class="nav-item">
+      <a class="nav-link  mx-1" href="jurusan.html">jurusan</a>
+    </li>
+
+    <!-- Dropdown Profil -->
+    <li class="nav-item dropdown mx-1">
+      <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Profil</a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="VIsidanmisi.html">Visi Dan Misi</a></li>
+        <li><a class="dropdown-item" href="halaamansejarah.html">Sejarah</a></li>
+        <li><a class="dropdown-item" href="halaamansejarah.html">Jurusan</a></li>
+        <li><hr class="dropdown-divider" /></li>
+        <li><a class="dropdown-item" href="#">Something else here</a></li>
+      </ul>
+    </li>
+
+    <!-- Dropdown Lainnya -->
+    <li class="nav-item dropdown mx-1">
+      <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Dropdown</a>
+      <ul class="dropdown-menu">
+        <li><a class="dropdown-item" href="#">Visi Dan Misi</a></li>
+        <li><a class="dropdown-item" href="berita.html">Berita</a></li>
+        <li><a class="dropdown-item" href="#">Another action</a></li>
+        <li><hr class="dropdown-divider" /></li>
+        <li><a class="dropdown-item" href="#">Something else here</a></li>
+      </ul>
+    </li>
+  </ul>
+</div>
+
+      </div>
+    </nav>
+
+  <!-- Judul -->
+  <section class="text-center my-4">
+    <h2 class="fw-bold">Ekstrakurikuler SMKN 4 Tasikmalaya</h2>
+    <p class="text-muted">Pilihan kegiatan untuk mengembangkan minat, bakat, dan keterampilan siswa.</p>
+  </section>
+
+  <!-- Daftar Eskul -->
+  <div class="container eskul-section">
+    <div class="row justify-content-center">
+
+      <!-- English Club -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/ec.BQTqDsuh.jpg" class="img-fluid rounded-start" alt="English Club">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">English Club</h5>
+              <p>Melatih kemampuan berbahasa Inggris melalui diskusi, debat, dan kegiatan interaktif lainnya.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- IT Club -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/it.BYa_G51_.jpg" class="img-fluid rounded-start" alt="IT Club">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">IT Club</h5>
+              <p>Mengembangkan keterampilan IT, mulai dari pemrograman, desain grafis, hingga jaringan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Laskar Pustaka -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/laskar.CeBn1OtK.jpg" class="img-fluid rounded-start" alt="Laskar Pustaka">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Laskar Pustaka</h5>
+              <p>Meningkatkan minat baca dan pengelolaan perpustakaan untuk mendukung literasi siswa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Perisai Diri -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/pd.BUD6DakP.jpg" class="img-fluid rounded-start" alt="Perisai Diri">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Perisai Diri</h5>
+              <p>Seni bela diri tradisional untuk melatih fisik, mental, sekaligus menjaga warisan budaya.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Basket -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/bskt.c2-G4Eus.jpg" class="img-fluid rounded-start" alt="Basket">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Basket</h5>
+              <p>Melatih fisik, strategi, dan kerjasama tim melalui olahraga basket.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Futsal -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/futsal.BLhIBqzK.jpg" class="img-fluid rounded-start" alt="Futsal">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Futsal</h5>
+              <p>Membentuk sportivitas, ketangkasan, dan kebugaran siswa melalui futsal.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pramuka -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/pramuk.DwXMHsR8.jpg" class="img-fluid rounded-start" alt="Pramuka">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Pramuka</h5>
+              <p>Membentuk kedisiplinan, kepemimpinan, dan jiwa sosial melalui kegiatan pramuka.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Bulu Tangkis -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/bultang.dnbauifs.jpg" class="img-fluid rounded-start" alt="Bulu Tangkis">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Bulu Tangkis</h5>
+              <p>Melatih keterampilan bulu tangkis serta membangun daya tahan fisik siswa.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cinematografi -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/cineam.BSgSd7Nd.jpg" class="img-fluid rounded-start" alt="Cinematografi">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Cinematografi</h5>
+              <p>Mempelajari seni pembuatan film, editing, hingga produksi video kreatif.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PMR -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/pmr.BOmGoy_Q.jpg" class="img-fluid rounded-start" alt="PMR">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">PMR</h5>
+              <p>Melatih siswa untuk siap siaga dalam pertolongan pertama dan kemanusiaan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PKS -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/ks.CXv3QUJt.jpg" class="img-fluid rounded-start" alt="PKS">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">PKS</h5>
+              <p>Menanamkan disiplin dan tanggung jawab menjaga ketertiban sekolah.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paskibra -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/paskib.D4NzW5Pg.jpg" class="img-fluid rounded-start" alt="Paskibra">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Paskibra</h5>
+              <p>Melatih baris-berbaris serta menumbuhkan semangat kebangsaan.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Seni -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/seni.Vv4aX6zv.jpg" class="img-fluid rounded-start" alt="Seni">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Seni</h5>
+              <p>Mengeksplorasi bakat seni siswa, seperti tari, musik, dan teater.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- PLH -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/plh.BJVb1d8R.jpg" class="img-fluid rounded-start" alt="PLH">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">PLH</h5>
+              <p>Mengedukasi tentang pelestarian lingkungan melalui kegiatan hijau.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Sepak Bola -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/sepak.Bn50BOOv.jpg" class="img-fluid rounded-start" alt="Sepak Bola">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Sepak Bola</h5>
+              <p>Meningkatkan keterampilan sepak bola dan kerjasama tim.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Voli -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/voli.CWmBNJvq.jpg" class="img-fluid rounded-start" alt="Voli">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Voli</h5>
+              <p>Meningkatkan fisik dan kekompakan lewat olahraga voli.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Boxing -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/boxi.B17rqw08.jpg" class="img-fluid rounded-start" alt="Boxing">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Boxing</h5>
+              <p>Melatih teknik tinju untuk kebugaran fisik, percaya diri, dan disiplin.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rohis -->
+      <div class="col-md-6">
+        <div class="card mb-4 eskul-card">
+          <div class="row g-0">
+            <div class="col-md-4">
+              <img src="https://web-sekolah-tawny.vercel.app/_nuxt/rohis.D44E_ZGr.jpg" class="img-fluid rounded-start" alt="Rohis">
+            </div>
+            <div class="col-md-8 bg-info text-dark p-3 rounded-end">
+              <h5 class="eskul-title">Rohis</h5>
+              <p>Menanamkan nilai-nilai keagamaan Islam melalui kajian dan kegiatan ibadah.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Script animasi muncul saat scroll -->
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const cards = document.querySelectorAll(".eskul-card");
+
+      function showOnScroll() {
+        cards.forEach((card, i) => {
+          const rect = card.getBoundingClientRect();
+          if (rect.top < window.innerHeight - 50) {
+            setTimeout(() => card.classList.add("show"), i * 100); // efek stagger
+          }
+        });
+      }
+
+      window.addEventListener("scroll", showOnScroll);
+      showOnScroll();
+    });
+  </script>
+<!-- Footer -->
+<footer class="bg-dark text-white pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row">
+
+      <!-- Alamat + Maps -->
+      <div class="col-md-6 mb-4">
+        <h5 class="fw-bold mb-3">Alamat</h5>
+        <p>
+          SMKN 4 Tasikmalaya<br />
+          Jl. Depok, Sukamenak, Purbaratu, Kota Tasikmalaya, Jawa Barat 46196
+        </p>
+        <div class="ratio ratio-16x9 rounded shadow">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.213116362029!2d108.25189907500041!3d-7.329945292678408!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f59eeb6bda36f%3A0xa9e724a275da6c2d!2sSMK%20Negeri%204%20Tasikmalaya!5e0!3m2!1sid!2sid!4v1758345717334!5m2!1sid!2sid"
+            style="border:0;"
+            allowfullscreen=""
+            loading="lazy"
+          ></iframe>
+        </div>
+      </div>
+
+      <!-- Media Sosial -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold mb-3">Media Sosial</h5>
+        <a href="https://www.youtube.com/channel/UCHKHj5jVQYjUAbD3rMqMJhQ" target="_blank" class="text-white d-block mb-2">
+          <i class="bi bi-youtube"></i> YouTube
+        </a>
+        <a href="https://www.facebook.com/SMKN4TasikmalayaOfficial" target="_blank" class="text-white d-block mb-2">
+          <i class="bi bi-facebook"></i> Facebook
+        </a>
+        <a href="https://www.instagram.com/smkn4tasikmalaya/" target="_blank" class="text-white d-block mb-2">
+          <i class="bi bi-instagram"></i> Instagram
+        </a>
+        <a href="https://www.tiktok.com/@smkn4tasikmalaya" target="_blank" class="text-white d-block mb-2">
+          <i class="bi bi-tiktok"></i> TikTok
+        </a>
+        <a href="https://twitter.com/smkn4tasik" target="_blank" class="text-white d-block">
+          <i class="bi bi-twitter"></i> Twitter
+        </a>
+      </div>
+
+      <!-- Tautan -->
+      <div class="col-md-3 mb-4">
+        <h5 class="fw-bold mb-3">Tautan</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-white text-decoration-none">Kemendikbud</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Provinsi Jabar</a></li>
+          <li><a href="#" class="text-white text-decoration-none">Ruang GTK</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <hr class="border-light" />
+    <p class="text-center mb-0">
+      &copy; 2025 SMKN 4 Tasikmalaya | Dibuat dengan Bootstrap oleh <strong>Tofan</strong>
+    </p>
+  </div>
+</footer>
+
+
+
+</body>
+</html>
